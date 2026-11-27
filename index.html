@@ -3,22 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ridgeline Builders WNC</title>
+    <meta name="description" content="Ridgeline Builders — Licensed General Contractors based in Brevard, NC. Custom home building, remodeling, decks, and residential construction across Western North Carolina.">
+    <title>Ridgeline Builders | Licensed General Contractors — Brevard, NC</title>
+    <link rel="icon" type="image/png" href="images/modernlogo.png">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header></header>
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#" class="brand-logo" aria-label="Ridgeline Builders Home">
+                <img src="images/modernlogo.png" alt="Ridgeline Builders Logo" class="nav-logo-img">
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="tel:4702330122" class="nav-phone">(470) 233-0122</a>
+                <a href="#contact" class="nav-cta">Request a Quote</a>
+            </nav>
+        </div>
+    </header>
 
     <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-logo-card">
+                    <img src="images/modernlogo.png" alt="Ridgeline Builders" class="hero-logo-img">
+                    <p class="hero-credential">Teren Marlow &bull; Licensed General Contractor</p>
+                </div>
+                <p class="hero-eyebrow">Serving Brevard, Asheville &amp; Western North Carolina</p>
+                <h1>Craftsmanship Built for the Blue Ridge Mountains</h1>
+                <p class="hero-subtitle">From custom mountain homes and full-scale renovations to timber decks and structural additions, we build with integrity from foundation to ridge.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Get a Free Estimate</a>
+                    <a href="tel:4702330122" class="btn-secondary">Call (470) 233-0122</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Our Construction Services</h2>
+                    <p>Tailored residential construction built to handle mountain terrain and four-season weather.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">&#9968;</div>
+                        <h3>Custom Home Builds</h3>
+                        <p>Ground-up custom residences engineered for sloped mountain lots, energy efficiency, and lasting structural quality.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">&#128296;</div>
+                        <h3>Remodels &amp; Renovations</h3>
+                        <p>Complete kitchen and bath transformations, structural wall removals, and whole-home modernizations.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">&#127969;</div>
+                        <h3>Decks, Porches &amp; Additions</h3>
+                        <p>Covered mountain-view porches, composite and hardwood decks, garages, and seamless living-space expansions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Trust Section -->
+        <section id="about" class="about-section">
+            <div class="section-container about-grid">
+                <div class="about-text">
+                    <p class="section-eyebrow">Why Ridgeline Builders</p>
+                    <h2>Licensed Expertise. Clear Communication.</h2>
+                    <p>Based in <strong>Brevard, NC</strong> and led by Licensed General Contractor <strong>Teren Marlow</strong>, Ridgeline Builders brings local Western North Carolina knowledge to every build—from steep-slope site prep and drainage to durable exterior finishes. We keep homeowners informed at every milestone with transparent estimates and hands-on oversight.</p>
+                    <ul class="trust-list">
+                        <li>North Carolina Licensed General Contractor</li>
+                        <li>Detailed, transparent project estimates</li>
+                        <li>Direct communication from start to walkthrough</li>
+                    </ul>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <span class="stat-number">Licensed</span>
+                        <span class="stat-label">General Contractors</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">Brevard</span>
+                        <span class="stat-label">&amp; All of Western NC</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">24–48h</span>
+                        <span class="stat-label">Estimate Inquiry Response</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">4-Season</span>
+                        <span class="stat-label">Mountain-Ready Durability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Placeholder Anchor for Upcoming Project Gallery -->
+        <section id="projects" class="projects-preview">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Recent Projects</h2>
+                    <p>Project photo gallery coming soon—have a specific build in mind? Request a consultation below.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Request Form -->
         <section id="contact" class="contact-section">
           <div class="container">
             <h2>Request a Quote</h2>
-            <p>Tell us about your project in Western North Carolina and we'll follow up with an estimate.</p>
+            <p>Tell us about your project in Western North Carolina or call Teren directly at <a href="tel:4702330122" class="inline-phone">(470) 233-0122</a>.</p>
 
             <form action="https://api.web3forms.com/submit" method="POST" class="quote-form" id="quoteForm">
               <input type="hidden" name="access_key" value="4b42844a-1c36-4af9-8bbe-a84a9356626c">
               <input type="hidden" name="subject" value="New Quote Request — Ridgeline Builders WNC">
-              <!-- Honeypot spam protection (kept hidden from real users) -->
               <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
               <div class="form-row">
@@ -57,7 +172,7 @@
               </div>
 
               <div class="form-group">
-                <label for="details">Project Details & Timeline *</label>
+                <label for="details">Project Details &amp; Timeline *</label>
                 <textarea id="details" name="details" rows="5" placeholder="Describe your scope, approximate square footage, and target start date..." required></textarea>
               </div>
 
@@ -68,7 +183,30 @@
         </section>
     </main>
 
-    <footer></footer>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand-block">
+                <div class="footer-logo-badge">
+                    <img src="images/modernlogo.png" alt="Ridgeline Builders Logo" class="footer-logo-img">
+                </div>
+                <div>
+                    <p class="footer-credential">Teren Marlow &bull; Licensed General Contractor</p>
+                    <p class="footer-tagline">Based in Brevard, NC—serving homeowners across Brevard, Asheville, Hendersonville, and surrounding Western North Carolina communities.</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="tel:4702330122">(470) 233-0122</a>
+                <a href="mailto:ridgelinebuilderswnc@gmail.com">ridgelinebuilderswnc@gmail.com</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Request a Quote</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ridgeline Builders. All rights reserved.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
