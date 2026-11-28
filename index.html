@@ -40,7 +40,7 @@
                     <img src="images/modernlogo.png" alt="Ridgeline Builders" class="hero-logo-img">
                     <p class="hero-credential">Teren Marlow &bull; Licensed General Contractor</p>
                 </div>
-                <p class="hero-eyebrow">Serving Transylvania County, Asheville &amp; Western North Carolina</p>
+                <p class="hero-eyebrow">Serving Brevard, Asheville &amp; Western North Carolina</p>
                 <h1>Craftsmanship Built for the Blue Ridge Mountains</h1>
                 <p class="hero-subtitle">From custom mountain homes and full-scale renovations to timber decks and structural additions, we build with integrity from foundation to ridge.</p>
                 <div class="hero-actions">
@@ -112,12 +112,47 @@
             </div>
         </section>
 
-        <!-- Placeholder Anchor for Upcoming Project Gallery -->
-        <section id="projects" class="projects-preview">
+        <!-- Before & After Project Showcase -->
+        <section id="projects" class="projects-section">
             <div class="section-container">
                 <div class="section-header">
                     <h2>Recent Projects</h2>
-                    <p>Project photo gallery coming soon—have a specific build in mind? Request a consultation below.</p>
+                    <p>Explore our before-and-after transformations across Western North Carolina.</p>
+                </div>
+
+                <div class="project-showcase">
+                    <!-- Project Type & Controls Header -->
+                    <div class="showcase-top-bar">
+                        <button type="button" class="carousel-btn" id="prevProjectBtn" aria-label="Previous project">&#8592; Previous</button>
+
+                        <div class="project-meta">
+                            <span class="project-counter" id="projectCounter">Project 1 of 4</span>
+                            <h3 class="project-type-title" id="projectTypeTitle">Kitchen Remodel &amp; Renovation</h3>
+                        </div>
+
+                        <button type="button" class="carousel-btn" id="nextProjectBtn" aria-label="Next project">Next &#8594;</button>
+                    </div>
+
+                    <!-- Side-by-Side Before & After Images -->
+                    <div class="before-after-grid">
+                        <figure class="ba-card">
+                            <span class="ba-badge ba-before">Before</span>
+                            <img src="images/kitchen_before.webp" alt="Kitchen before renovation" id="projectBeforeImg">
+                        </figure>
+
+                        <figure class="ba-card">
+                            <span class="ba-badge ba-after">After</span>
+                            <img src="images/kitchen_after.jpg" alt="Kitchen after renovation" id="projectAfterImg">
+                        </figure>
+                    </div>
+
+                    <!-- Dot Indicators -->
+                    <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Select a project">
+                        <button type="button" class="dot active" data-index="0" aria-label="Project 1: Kitchen Remodel & Renovation"></button>
+                        <button type="button" class="dot" data-index="1" aria-label="Project 2: Bathroom & Shower Demolition"></button>
+                        <button type="button" class="dot" data-index="2" aria-label="Project 3: Custom Timber Deck Stairs"></button>
+                        <button type="button" class="dot" data-index="3" aria-label="Project 4: Screened Camp Cabin Build"></button>
+                    </div>
                 </div>
             </div>
         </section>

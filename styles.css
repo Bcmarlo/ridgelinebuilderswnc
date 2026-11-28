@@ -274,11 +274,6 @@ body {
   box-shadow: 0 10px 24px rgba(13, 36, 21, 0.1);
 }
 
-.service-icon {
-  font-size: 1.75rem;
-  margin-bottom: 1rem;
-}
-
 .service-card h3 {
   margin: 0 0 0.6rem;
   font-size: 1.25rem;
@@ -377,14 +372,137 @@ body {
   font-weight: 500;
 }
 
-/* Projects Preview Placeholder */
-.projects-preview {
-  padding: 4rem 0 2rem;
+/* Before & After Project Showcase */
+.projects-section {
+  padding: 5rem 0;
   background-color: #ffffff;
 }
 
-.projects-preview .section-header {
-  margin-bottom: 0;
+.project-showcase {
+  max-width: 980px;
+  margin: 0 auto;
+  background-color: #f8faf8;
+  border: 1px solid #dce5df;
+  border-top: 4px solid #a65d28;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 10px 28px rgba(13, 36, 21, 0.06);
+}
+
+.showcase-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.project-meta {
+  text-align: center;
+}
+
+.project-counter {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #a65d28;
+  margin-bottom: 0.25rem;
+}
+
+.project-type-title {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  color: #0d2415;
+  font-weight: 800;
+}
+
+.carousel-btn {
+  padding: 0.65rem 1.15rem;
+  background-color: #0d2415;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.carousel-btn:hover {
+  background-color: #a65d28;
+}
+
+.before-after-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.ba-card {
+  position: relative;
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #dce5df;
+  background-color: #0d2415;
+  aspect-ratio: 3 / 4;
+}
+
+.ba-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ba-badge {
+  position: absolute;
+  top: 0.9rem;
+  left: 0.9rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.ba-before {
+  background-color: #0d2415;
+  color: #ffffff;
+}
+
+.ba-after {
+  background-color: #a65d28;
+  color: #ffffff;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.carousel-dots .dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: none;
+  background-color: #c5d1c9;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.carousel-dots .dot.active {
+  background-color: #a65d28;
+  transform: scale(1.25);
 }
 
 /* Quote Request Form */
@@ -566,6 +684,30 @@ body {
 @media (max-width: 840px) {
   .services-grid,
   .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .project-showcase {
+    padding: 1.25rem;
+  }
+
+  .showcase-top-bar {
+    flex-wrap: wrap;
+  }
+
+  .project-meta {
+    order: -1;
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .carousel-btn {
+    flex: 1;
+  }
+
+  .before-after-grid {
     grid-template-columns: 1fr;
   }
 }
