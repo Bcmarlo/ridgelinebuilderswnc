@@ -67,9 +67,9 @@ const projectsData = [
   },
   {
     type: "Bathroom Renovation",
-    beforeImg: "images/shower2_before.jpg",
+    beforeImg: "images/shower2_before.jpeg",
     beforeAlt: "Existing tiled walk-in shower and bathroom prior to demolition",
-    afterImg: "images/shower2_after.jpg",
+    afterImg: "images/shower2_after.jpeg",
     afterAlt: "Bathroom gutted down to wood framing and concrete subfloor after demolition"
   },
   {
